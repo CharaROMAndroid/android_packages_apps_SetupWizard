@@ -54,4 +54,7 @@
     <string name="nothing_here">Nothing here... Almost like we\'re trying to say that we don\'t have telemetry. Strange, right?</string>
     <string name="accessibility_text_reading_conversation_message_1">Any weekend plans?</string>
     <string name="accessibility_text_reading_conversation_message_2">Heading to the beach. Want to join?</string>
+
+    <!-- Setup Wizard Skip -->
+    <string name="skip_setupwizard">Skipping Setup Wizard...</string>
 </resources>
