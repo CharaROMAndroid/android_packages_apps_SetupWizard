@@ -5,15 +5,19 @@
  */
 package org.lineageos.setupwizard
 
+import android.content.ComponentName
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import android.os.UserHandle
 import android.util.TypedValue
+import android.view.KeyEvent
 import android.view.View
 import android.view.ViewGroup
 import android.view.ViewGroup.MarginLayoutParams
 import android.widget.TextView
 import androidx.activity.OnBackPressedCallback
+import com.android.internal.accessibility.util.AccessibilityUtils
 import androidx.core.view.updateLayoutParams
 import com.google.android.material.button.MaterialButton
 import com.google.android.setupcompat.util.SystemBarHelper
@@ -29,6 +33,9 @@ class WelcomeActivity : SubBaseActivity() {
 
     private val isSkipAvailable: Boolean
         get() = Build.TYPE == "eng"
+
+    private var volumeUpLongPress = false
+    private var volumeDownLongPress = false
 
     override fun onStartSubactivity() {
         // no-op
@@ -64,6 +71,47 @@ class WelcomeActivity : SubBaseActivity() {
             } else {
                 getString(R.string.setup_welcome_message, getString(R.string.os_name))
             }
+    }
+
+    // Recreate stock dual volume button long-press gesture to toggle TalkBack
+    override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
+        if (keyCode == KeyEvent.KEYCODE_VOLUME_UP || keyCode == KeyEvent.KEYCODE_VOLUME_DOWN) {
+            if (keyCode == KeyEvent.KEYCODE_VOLUME_UP) {
+                volumeUpLongPress = true
+            } else {
+                volumeDownLongPress = true
+            }
+            event.startTracking()
+            return true
+        }
+        return super.onKeyDown(keyCode, event)
+    }
+
+    override fun onKeyLongPress(keyCode: Int, event: KeyEvent): Boolean {
+        if (volumeUpLongPress && volumeDownLongPress) {
+            val enabled =
+                AccessibilityUtils.getEnabledServicesFromSettings(this, UserHandle.myUserId())
+                    .isNotEmpty()
+            AccessibilityUtils.setAccessibilityServiceState(
+                this,
+                ComponentName(
+                    "org.calyxos.talkback",
+                    "com.google.android.marvin.talkback.TalkBackService",
+                ),
+                !enabled,
+            )
+            return true
+        }
+        return super.onKeyLongPress(keyCode, event)
+    }
+
+    override fun onKeyUp(keyCode: Int, event: KeyEvent): Boolean {
+        if (keyCode == KeyEvent.KEYCODE_VOLUME_UP) {
+            volumeUpLongPress = false
+        } else if (keyCode == KeyEvent.KEYCODE_VOLUME_DOWN) {
+            volumeDownLongPress = false
+        }
+        return super.onKeyUp(keyCode, event)
     }
 
     private fun MaterialButton.applyChipStyle(label: CharSequence) {
