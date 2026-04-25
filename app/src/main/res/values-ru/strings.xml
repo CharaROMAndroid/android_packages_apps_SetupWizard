@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Мастер настройки</string>
     <string name="cancel">Отмена</string>
@@ -80,4 +75,6 @@
     <string name="swipe_up_to_go_home">Проведите вверх для перехода на главный экран</string>
     <string name="tap_home_to_go_home">Нажмите на значок посередине, чтобы перейти на главный экран</string>
     <string name="press_center_to_go_home">Нажмите на центральную кнопку, чтобы перейти на главный экран</string>
-</resources>
+
+<string name="services_find_privacy_policy">Вы можете ознакомиться с политикой конфиденциальности на другом устройстве, посетив <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
+    </resources>

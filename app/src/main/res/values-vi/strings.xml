@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Trình hướng dẫn thiết lập</string>
     <string name="cancel">Hủy</string>
@@ -80,4 +75,6 @@
     <string name="swipe_up_to_go_home">Vuốt lên để về màn hình chính</string>
     <string name="tap_home_to_go_home">Chạm vào biểu tượng điều hướng ở giữa để về màn hình chính</string>
     <string name="press_center_to_go_home">Nhấn nút giữa để quay về màn hình chính</string>
-</resources>
+
+<string name="services_find_privacy_policy">Bạn có thể đọc chính sách bảo mật trên một thiết bị khác bằng cách truy cập <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
+    </resources>

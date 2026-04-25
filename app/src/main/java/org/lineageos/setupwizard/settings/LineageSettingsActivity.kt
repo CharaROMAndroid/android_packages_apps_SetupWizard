@@ -38,6 +38,8 @@ class LineageSettingsActivity : BaseSetupWizardActivity() {
         metricsItem.setOnCheckedChangeListener { isChecked ->
             SetupWizardApp.settingsBundle.putBoolean(KEY_SEND_METRICS, isChecked)
         }
+        // CharaROM: hide Lineage stats/metrics row
+        metricsItem.isVisible = false
 
         supportsKeyDisabler = isKeyDisablerSupported(this)
         navKeysItem.isVisible = supportsKeyDisabler

@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Setup Wizard</string>
     <string name="os_name" translatable="false">crDroid</string>
@@ -12,7 +7,7 @@
     <string name="lineage_wizard_script_user_uri" translatable="false">android.resource://org.lineageos.setupwizard/raw/lineage_wizard_script_user</string>
     <string name="lineage_wizard_script_managed_profile_uri" translatable="false">android.resource://org.lineageos.setupwizard/raw/lineage_wizard_script_managed_profile</string>
 
-    <string name="activity_label_empty" />
+    <string name="activity_label_empty"/>
 
     <string name="cancel">Cancel</string>
     <string name="next">Next</string>
@@ -115,4 +110,6 @@
     <string name="swipe_up_to_go_home">Swipe up to go home</string>
     <string name="tap_home_to_go_home">Tap the center nav icon to go home</string>
     <string name="press_center_to_go_home">Press the center button to go home</string>
+<string name="accessibility_text_reading_conversation_message_1">Any weekend plans?</string>
+    <string name="accessibility_text_reading_conversation_message_2">Heading to the beach. Want to join?</string>
 </resources>

@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Qurulum Sehrbazı</string>
     <string name="cancel">İmtina</string>
@@ -80,4 +75,6 @@
     <string name="swipe_up_to_go_home">Ana ekran üçün yuxarı sürüşdür</string>
     <string name="tap_home_to_go_home">Ana ekrana getmək üçün mərkəzdəki nav simgəsinə toxun</string>
     <string name="press_center_to_go_home">Ana ekran üçün mərkəzdəki düyməyə bas</string>
-</resources>
+
+<string name="services_find_privacy_policy">Məxfilik siyasətini fərqli cihazda <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g> ünvanını ziyarət edərək oxuya bilərsiniz</string>
+    </resources>
