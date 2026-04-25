@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">راهنمای راه‌اندازی</string>
     <string name="cancel">لغو</string>
@@ -80,4 +75,6 @@
     <string name="swipe_up_to_go_home">بالا کشیدن برای رفتن به خانه</string>
     <string name="tap_home_to_go_home">برای رفتن به خانه، روی نماد ناوبری مرکزی ضربه بزنید</string>
     <string name="press_center_to_go_home">برای رفتن به خانه، دکمه وسط را فشار دهید</string>
-</resources>
+
+<string name="services_find_privacy_policy">شما می‌توانید سیاست های حریم خصوصی را بر روی یک دستگاه دیگر با بازدید از <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g> بخوانید</string>
+    </resources>

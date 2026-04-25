@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Assistent de configuració</string>
     <string name="cancel">Cancel·la</string>
@@ -80,4 +75,6 @@
     <string name="swipe_up_to_go_home">Llisqueu cap amunt per anar a l\'inici</string>
     <string name="tap_home_to_go_home">Toqueu la icona central de navegació per anar a l\'inici</string>
     <string name="press_center_to_go_home">Premeu el botó central per tornar a la pantalla d\'inici</string>
-</resources>
+
+<string name="services_find_privacy_policy">Podeu llegir la política de privadesa en un altre dispositiu visitant <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
+    </resources>

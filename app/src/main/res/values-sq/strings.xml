@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Asistenti i Konfigurimit</string>
     <string name="cancel">Anullo</string>
@@ -66,4 +61,5 @@
     <string name="theme_summary">Tema e errët përdor një sfond të zi për të ndihmuar në ruajtjen e baterisë më gjatë në disa ekrane</string>
     <string name="dark">E errët</string>
     <string name="light">E bardhë</string>
-</resources>
+<string name="services_find_privacy_policy">Ju mund të lexoni politikën e privatësisë në një pajisje tjetër duke vizituar  <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
+    </resources>
