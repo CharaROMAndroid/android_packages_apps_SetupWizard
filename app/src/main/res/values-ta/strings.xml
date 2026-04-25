@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">அமைப்பு வழிகாட்டி</string>
     <string name="next">அடுத்து</string>
@@ -51,4 +46,5 @@
     <string name="theme_summary">இருள் தோற்றம், சில திரைகளில் மின்கலம் நீண்ட நேரம் நீடிக்கும் வகையில், கருப்புப் பின்னணியைப் பயன்படுத்துகிறது</string>
     <string name="dark">இருள்</string>
     <string name="light">வெளிர்</string>
-</resources>
+<string name="services_find_privacy_policy"><xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g> இதைப் பார்வையிடுவதன் மூலம் மற்றொரு கருவியில் தனியுரிமைக் கொள்கையைப் படிக்கலாம்</string>
+    </resources>

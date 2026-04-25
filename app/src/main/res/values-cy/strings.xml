@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Dewin gosod</string>
     <string name="next">Nesaf</string>
@@ -47,4 +42,5 @@
     <string name="hide_gesture_hint">Cuddio hintiau llywio ag ystumiau</string>
     <string name="theme_summary">Mae\'r thema dywyll yn defnyddio cefndir du i\'r batri aros yn fyw yn hirach gyda rhai sgriniau</string>
     <string name="dark">Tywyll</string>
-</resources>
+<string name="services_find_privacy_policy">Gellir darllen y polisi preifatrwydd ar ddyfais arall wrth ymweld â <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
+    </resources>

@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: 2013-2015 The CyanogenMod Project
-     SPDX-FileCopyrightText: The LineageOS Project
-     SPDX-License-Identifier: Apache-2.0
--->
+<?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">אשף ההגדרות</string>
     <string name="next">הבא</string>
@@ -51,4 +46,5 @@
     <string name="theme_summary">ערכת נושא כהה משתמשת ברקע שחור כדי לשמור על  זמן סוללה ארוך יותר במסכים מסויימים</string>
     <string name="dark">כהה</string>
     <string name="light">בהיר</string>
-</resources>
+<string name="services_find_privacy_policy">ניתן לעיין במדיניות הפרטיות בהתקן אחר באמצעות ביקור בכתובת  <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
+    </resources>
