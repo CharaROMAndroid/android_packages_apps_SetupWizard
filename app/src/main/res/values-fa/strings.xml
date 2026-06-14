@@ -52,11 +52,7 @@
     <string name="update_recovery_setting">ریکاوری crDroid را در کنار سیستم عامل به روز کنید</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">ویژگی‌های لینیِج اواِس</string>
-    <string name="services_pp_explanation">این خدمات در جهت افزایش قابلیت‌های دستگاه شما عمل می‌کنند. داده‌ها مطابق سیاست های حریم خصوصی <xliff:g id="name" example="crDroid">%1$s</xliff:g> مورد استفاده قرار خواهند گرفت.</string>
-    <string name="services_find_privacy_policy">می‌توانید با مراجعه به آدرس زیر، سیاست حفظ حریم خصوصی را در دستگاه دیگری مطالعه کنید:</string>
-    <string name="services_help_improve_cm">کمک به بهبود <xliff:g id="name" example="crDroid">%s</xliff:g></string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Help improve crDroid">%1$s</xliff:g> با ارسال خودکار داده های عیب یابی و استفاده به <xliff:g id="name" example="crDroid">%2$s</xliff:g>. این اطلاعات قادر به آشکار سازی هویت شما نبوده و به تیم های مشغول بر روی چیز هایی مثل عمر باتری، کارایی نرم افزار و ویژگی های <xliff:g id="name" example="crDroid">%3$s</xliff:g> جدید کمک می‌کند.</string>
-    <string name="services_metrics_title">ارسال داده‌های تشخیصی</string>
+
     <string name="services_os_nav_keys_label"><b>استفاده از کلیدهای پیمایش صفحه نمایش</b> به جای کلیدهای سخت‌افزاری.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">پیمایش</string>
@@ -75,6 +71,4 @@
     <string name="swipe_up_to_go_home">بالا کشیدن برای رفتن به خانه</string>
     <string name="tap_home_to_go_home">برای رفتن به خانه، روی نماد ناوبری مرکزی ضربه بزنید</string>
     <string name="press_center_to_go_home">برای رفتن به خانه، دکمه وسط را فشار دهید</string>
-
-<string name="services_find_privacy_policy">شما می‌توانید سیاست های حریم خصوصی را بر روی یک دستگاه دیگر با بازدید از <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g> بخوانید</string>
     </resources>

@@ -52,11 +52,7 @@
     <string name="update_recovery_setting">Actualitza el recuperador del crDroid juntament amb el sistema operatiu</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">Característiques de crDroid</string>
-    <string name="services_pp_explanation">Aquests serveis funcionen per ampliar les capacitats del vostre dispositiu. Les dades s\'utilitzaran d\'acord amb la política de privadesa de &lt;xliff:g id=\"name\" example=\"crDroid\"&gt;.</string>
-    <string name="services_find_privacy_policy">Podeu llegir la política de privadesa en un altre dispositiu visitant:</string>
-    <string name="services_help_improve_cm">Ajuda a millorar <xliff:g id="name" example="crDroid">%s</xliff:g></string>
-    <string name="services_metrics_label">&lt;xliff:g id=\"name\" example=\"Help improve crDroid\"&gt; enviant automàticament dades de diagnòstic i d\'ús a &lt;xliff:g id=\"name\" example=\"crDroid\"&gt;. Aquesta informació no es pot utilitzar per identificar-vos i dóna un cop de mà als equips que treballen en coses com ara la durada de la bateria, el rendiment de les aplicacions i les noves característiques de &lt;xliff:g id=\"name\" example=\"crDroid\"&gt;.</string>
-    <string name="services_metrics_title">Contribuïu amb dades de diagnòstic</string>
+
     <string name="services_os_nav_keys_label"><b>Utilitza les tecles de navegació en pantalla</b> enlloc de les tecles físiques.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation"/>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navegació</string>
@@ -75,6 +71,4 @@
     <string name="swipe_up_to_go_home">Llisqueu cap amunt per anar a l\'inici</string>
     <string name="tap_home_to_go_home">Toqueu la icona central de navegació per anar a l\'inici</string>
     <string name="press_center_to_go_home">Premeu el botó central per tornar a la pantalla d\'inici</string>
-
-<string name="services_find_privacy_policy">Podeu llegir la política de privadesa en un altre dispositiu visitant <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
     </resources>
