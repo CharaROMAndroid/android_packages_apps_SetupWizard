@@ -52,11 +52,7 @@
     <string name="update_recovery_setting">Atualizar o crDroid Recovery junto com o sistema operacional</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">Recursos do crDroid</string>
-    <string name="services_pp_explanation">Estes serviços trabalham para você, estendendo os recursos do seu dispositivo. Os dados serão usados de acordo com a política de privacidade do <xliff:g id="name" example="crDroid">%1$s</xliff:g>.</string>
-    <string name="services_find_privacy_policy">Você pode ler a política de privacidade em outro dispositivo visitando:</string>
-    <string name="services_help_improve_cm">Ajude a melhorar o <xliff:g id="name" example="crDroid">%s</xliff:g></string>
-    <string name="services_metrics_label"><xliff:g id="name" example="Help improve crDroid">%1$s</xliff:g> enviando automaticamente dados de diagnóstico e utilização ao  <xliff:g id="name" example="crDroid">%2$s</xliff:g>. Esta informação não pode ser usada para identificá-lo e ajuda os desenvolvedores a melhorarem coisas como, a duração da bateria, desempenho de apps e o desenvolvimento de novos recursos para o <xliff:g id="name" example="crDroid">%3$s</xliff:g>.</string>
-    <string name="services_metrics_title">Contribue com dados de diagnóstico</string>
+
     <string name="services_os_nav_keys_label"><b>Use as teclas de navegação na tela</b> em vez de botões físicos.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navegação</string>
@@ -75,6 +71,4 @@
     <string name="swipe_up_to_go_home">Deslize para cima para ir para a tela inicial</string>
     <string name="tap_home_to_go_home">Toque no ícone de navegação do centro para ir para a tela inicial</string>
     <string name="press_center_to_go_home">Pressione o botão central para ir para a tela inicial </string>
-
-<string name="services_find_privacy_policy">Você pode ler a política de privacidade em outro dispositivo visitando <xliff:g id="uri" example="https://lineageos.org/legal">%1$s</xliff:g></string>
     </resources>
