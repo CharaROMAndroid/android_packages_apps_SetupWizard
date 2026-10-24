@@ -43,6 +43,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="@dimen/welcome_wide_logo_height"
                     android:adjustViewBounds="true"
+                    android:contentDescription="@null"
+                    android:importantForAccessibility="no"
                     android:scaleType="fitCenter"
                     android:src="@drawable/logo" />
 

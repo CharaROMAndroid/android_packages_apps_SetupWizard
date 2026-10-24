@@ -9,6 +9,13 @@
     <style name="Theme.Setup" parent="@style/SudThemeGlifExpressive.DayNight">
         <item name="sucUsePartnerResource">true</item>
         <item name="sudUsePartnerHeavyTheme">true</item>
+        <item name="colorPrimary">@color/materialColorPrimary</item>
+        <item name="colorOnPrimary">@color/materialColorOnPrimary</item>
+        <item name="colorAccent">@color/lineage_accent</item>
+        <item name="android:colorAccent">@color/lineage_accent</item>
+        <item name="sudEditBoxColor">@color/lineage_accent</item>
+        <item name="sucFooterBarPrimaryFooterBackground">@color/setup_compat_footer_primary_button_bg_color</item>
+        <item name="sucFooterBarPrimaryFooterButtonEnabledTextColor">@color/setup_compat_footer_primary_button_text_color</item>
     </style>
 
     <!-- TV -->

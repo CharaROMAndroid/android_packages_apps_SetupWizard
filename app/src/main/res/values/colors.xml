@@ -5,22 +5,21 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <color name="lineage_accent">#1366A5</color>
+    <!-- Exact crimson used by the existing CharaROM logo.png. -->
+    <color name="chara_crimson">#B11226</color>
+    <color name="lineage_accent">@color/chara_crimson</color>
 
     <color name="button_bar_text_enabled">#ff1e1e1e</color>
     <color name="button_bar_text_disabled">#321e1e1e</color>
 
 
-    <color name="setup_compat_footer_primary_button_bg_color">@*android:color/system_primary_light
-    </color>
-    <color name="setup_compat_footer_primary_button_text_color">
-        @*android:color/system_on_primary_light
-    </color>
+    <color name="setup_compat_footer_primary_button_bg_color">@color/chara_crimson</color>
+    <color name="setup_compat_footer_primary_button_text_color">@android:color/white</color>
 
-    <color name="materialColorPrimary">@*android:color/system_primary_light</color>
-    <color name="materialColorOnPrimary">@*android:color/system_on_primary_light</color>
+    <color name="materialColorPrimary">@color/chara_crimson</color>
+    <color name="materialColorOnPrimary">@android:color/white</color>
 
-    <color name="finish_swipe_arrow">#1366A5</color>
+    <color name="finish_swipe_arrow">@color/chara_crimson</color>
 
     <!-- TV -->
     <color name="tv_background">#000000</color>
