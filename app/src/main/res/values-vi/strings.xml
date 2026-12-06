@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Định vị nâng cao</string>
     <string name="location_access_summary"><b>Cho phép những ứng dụng đã hỏi quyền</b> sử dụng thông tin vị trí của bạn. Những thông tin này có thể bao gồm vị trí hiện tại và trước đó của bạn.</string>
     <string name="location_agps_access_summary">Khi vị trí được bật, hãy <b>tải xuống dữ liệu hỗ trợ vệ tinh từ internet</b>, dữ liệu này có thể cải thiện đáng kể hiệu suất khởi động GPS.</string>
-    <string name="update_recovery_title">Cập nhật crDroid Recovery</string>
-    <string name="update_recovery_description">Cập nhật crDroid Recovery khi bật máy lần đầu sau mỗi bản cập nhật.</string>
+    <string name="update_recovery_title">Cập nhật CharaROM Recovery</string>
+    <string name="update_recovery_description">Cập nhật CharaROM Recovery khi bật máy lần đầu sau mỗi bản cập nhật.</string>
     <string name="update_recovery_warning">Recovery sẽ được cập nhật sau khi bạn hoàn thành cài đặt. Nếu bạn muốn giữ nguyên, hãy tắt tính năng này.</string>
-    <string name="update_recovery_setting">Cập nhật crDroid Recovery song song với hệ điều hành</string>
+    <string name="update_recovery_setting">Cập nhật CharaROM Recovery song song với hệ điều hành</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Các tính năng crDroid</string>
+    <string name="setup_services">Các tính năng CharaROM</string>
 
     <string name="services_os_nav_keys_label"><b>Sử dụng các phím điều hướng trên màn hình</b> thay cho các phím cứng.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
@@ -71,4 +71,5 @@
     <string name="swipe_up_to_go_home">Vuốt lên để về màn hình chính</string>
     <string name="tap_home_to_go_home">Chạm vào biểu tượng điều hướng ở giữa để về màn hình chính</string>
     <string name="press_center_to_go_home">Nhấn nút giữa để quay về màn hình chính</string>
-    </resources>
+    <string name="nothing_here">Không có gì ở đây cả... Gần như thể chúng tôi đang cố nói rằng chúng tôi không có đo từ xa. Lạ thật, đúng không?</string>
+</resources>

@@ -26,12 +26,12 @@
     <string name="setup_location">Služby určení polohy</string>
     <string name="location_access_summary"><b>Povolí aplikacím, které žádaly oprávnění</b> použít vaše informace o poloze. To může zahrnovat vaši aktuální, ale i minulé polohy.</string>
     <string name="location_agps_access_summary">Když je poloha zapnutá, <b>stahujte data satelitní asistence z internetu</b>, což může výrazně zlepšit výkon spuštění systému GPS.</string>
-    <string name="update_recovery_title">Aktualizovat crDroid recovery</string>
-    <string name="update_recovery_description">Aktualizace crDroid recovery při prvním spuštění po každé aktualizaci</string>
+    <string name="update_recovery_title">Aktualizovat CharaROM recovery</string>
+    <string name="update_recovery_description">Aktualizace CharaROM recovery při prvním spuštění po každé aktualizaci</string>
     <string name="update_recovery_warning">Oddíl recovery bude aktualizován ihned poté, co dokončíte nastavení. Vypněte tuto funkci, jestliže si přejete ponechat oddíl nezměněný.</string>
-    <string name="update_recovery_setting">Aktualizovat crDroid recovery společně s OS</string>
+    <string name="update_recovery_setting">Aktualizovat CharaROM recovery společně s OS</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid funkce</string>
+    <string name="setup_services">CharaROM funkce</string>
     <string name="services_os_nav_keys_label"><b>Použít navigační klávesy na obrazovce</b> namísto hw kláves.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigace</string>
@@ -43,4 +43,5 @@
     <string name="theme_summary">Tmavý motiv používá černé pozadí, které pomáhá na některých modelech šetřit baterii</string>
     <string name="dark">Tmavý</string>
     <string name="light">Světlý</string>
-    </resources>
+    <string name="nothing_here">Tady nic není... Skoro jako bychom se snažili říct, že nemáme žádnou telemetrii. Zvláštní, že?</string>
+</resources>

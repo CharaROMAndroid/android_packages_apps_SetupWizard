@@ -22,10 +22,11 @@
     <string name="intro_restore_button">Aisig o lethbhreac-glèidhidh</string>
     <string name="setup_location">Seirbheisean ionaid</string>
     <string name="location_access_summary"><b>Leig le aplacaidean a dh’iarr cead uat</b> fiosrachadh mu d’ ionad a chleachdadh. Dh’fhaoidte gun gabh seo a-staigh an dà chuid d’ ionad làithreach agus far an robh thu roimhe.</string>
-    <string name="update_recovery_title">Ùraich aiseag crDroid</string>
-    <string name="update_recovery_description">Ùraichidh seo aiseag crDroid air a’ chiad bhùtadh às dèidh gach ùrachadh.</string>
+    <string name="update_recovery_title">Ùraich aiseag CharaROM</string>
+    <string name="update_recovery_description">Ùraichidh seo aiseag CharaROM air a’ chiad bhùtadh às dèidh gach ùrachadh.</string>
     <string name="update_recovery_warning">Thèid an t-aiseag ùrachadh cho luath ’s a bhios tu deiseil leis an t-suidheachadh. Ma tha thu airson a chumail mar a bha e, cuir an gleus seo à comas.</string>
-    <string name="update_recovery_setting">Ùraich aiseag crDroid leis an t-siostam obrachaidh</string>
-    <string name="setup_services">Gleusan crDroid</string>
+    <string name="update_recovery_setting">Ùraich aiseag CharaROM leis an t-siostam obrachaidh</string>
+    <string name="setup_services">Gleusan CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Cleachd iuchraichean seòladaireachd air an sgrìn</b> seach iuchraichean bathair-chruaidh.</string>
-    </resources>
+    <string name="nothing_here">Chan eil dad an seo... Cha mhòr mar gum biodh sinn a\' feuchainn ri ràdh nach eil tele-mheasadh againn. Neònach, nach eil?</string>
+</resources>

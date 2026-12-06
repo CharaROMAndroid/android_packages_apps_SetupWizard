@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Ulepszona lokalizacja</string>
     <string name="location_access_summary"><b>Zezwalaj aplikacjom, które zapytały cię o zezwolenie</b> do używania informacji o twojej lokalizacji. Może to obejmować twoje poprzednie, ale i bieżącą lokalizację.</string>
     <string name="location_agps_access_summary">Gdy lokalizacja jest włączona, <b>pobierz dane pomocy satelitarnej z internetu</b>, co może znacznie poprawić wydajność uruchamiania GPS.</string>
-    <string name="update_recovery_title">Aktualizuj crDroid Recovery</string>
-    <string name="update_recovery_description">Aktualizuje crDroid Recovery przy pierwszym uruchomieniu, po każdej aktualizacji.</string>
+    <string name="update_recovery_title">Aktualizuj CharaROM Recovery</string>
+    <string name="update_recovery_description">Aktualizuje CharaROM Recovery przy pierwszym uruchomieniu, po każdej aktualizacji.</string>
     <string name="update_recovery_warning">Recovery zostanie zaktualizowane po zakończeniu konfiguracji. Jeśli chcesz zachować obecną wersję, wyłącz tę funkcję.</string>
-    <string name="update_recovery_setting">Aktualizuj crDroid Recovery razem z aktualizacją systemu</string>
+    <string name="update_recovery_setting">Aktualizuj CharaROM Recovery razem z aktualizacją systemu</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Funkcje crDroid</string>
+    <string name="setup_services">Funkcje CharaROM</string>
 
     <string name="services_os_nav_keys_label"><b>Użyj ekranowych przycisków nawigacyjnych</b> zamiast klawiszy sprzętowych.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
@@ -71,4 +71,5 @@
     <string name="swipe_up_to_go_home">Przesuń w górę, aby wrócić do ekranu głównego</string>
     <string name="tap_home_to_go_home">Dotknij środkowej ikony nawigacji, aby przejść do ekranu głównego</string>
     <string name="press_center_to_go_home">Naciśnij środkowy przycisk nawigacji, aby wrócić do ekranu głównego</string>
-    </resources>
+    <string name="nothing_here">Nic tu nie ma... Prawie tak, jakbyśmy próbowali powiedzieć, że nie mamy telemetrii. Dziwne, prawda?</string>
+</resources>

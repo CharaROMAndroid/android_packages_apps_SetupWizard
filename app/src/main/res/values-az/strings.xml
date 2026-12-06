@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Təkmil yerləşmə</string>
     <string name="location_access_summary"><b>Yer bilgilərinizi istəyən tətbiqlərə icazə verin.</b> Bu hazırkı və keçmiş yerləşmənizi ehtiva edə bilər.</string>
     <string name="location_agps_access_summary">Yerləşmə açıq olduqda, <b>peyk köməkçi verilərini internetdən endirin</b>, bu GPS-in başlatma performansını əhəmiyyətli dərəcədə artıra bilər.</string>
-    <string name="update_recovery_title">crDroid Geri qaytarma Rejimini Güncəllə</string>
-    <string name="update_recovery_description">Hər güncəlləmədən sonrakı ilk açılışda crDroid Geri qaytarma rejimini güncəlləyir.</string>
+    <string name="update_recovery_title">CharaROM Geri qaytarma Rejimini Güncəllə</string>
+    <string name="update_recovery_description">Hər güncəlləmədən sonrakı ilk açılışda CharaROM Geri qaytarma rejimini güncəlləyir.</string>
     <string name="update_recovery_warning">Qurulum bitən kimi Geri qaytarma rejimi güncəllənəcək. Sağlam qalmasını istəyirsinizsə, bu özəlliyi sıradan çıxardın.</string>
-    <string name="update_recovery_setting">ƏS ilə birgə crDroid Geri qaytarma rejimini də güncəllə</string>
+    <string name="update_recovery_setting">ƏS ilə birgə CharaROM Geri qaytarma rejimini də güncəllə</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid özəllikləri</string>
+    <string name="setup_services">CharaROM özəllikləri</string>
     <string name="services_os_nav_keys_label">Donanım düymələri əvəzinə <b>ekran üzərindəki naviqasiya düymələrini istifadə edin.</b></string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Hərəkət</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Ana ekran üçün yuxarı sürüşdür</string>
     <string name="tap_home_to_go_home">Ana ekrana getmək üçün mərkəzdəki nav simgəsinə toxun</string>
     <string name="press_center_to_go_home">Ana ekran üçün mərkəzdəki düyməyə bas</string>
-    </resources>
+    <string name="nothing_here">Burada heç nə yoxdur... Sanki telemetriyamızın olmadığını deməyə çalışırıq. Qəribədir, elə deyil?</string>
+</resources>

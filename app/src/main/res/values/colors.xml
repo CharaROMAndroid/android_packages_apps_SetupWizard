@@ -13,8 +13,8 @@
     <color name="button_bar_text_disabled">#321e1e1e</color>
 
 
-    <color name="setup_compat_footer_primary_button_bg_color">@color/chara_crimson</color>
-    <color name="setup_compat_footer_primary_button_text_color">@android:color/white</color>
+    <color name="setup_compat_footer_primary_button_bg_color">@*android:color/system_primary_light</color>
+    <color name="setup_compat_footer_primary_button_text_color">@*android:color/system_on_primary_light</color>
 
     <color name="materialColorPrimary">@color/chara_crimson</color>
     <color name="materialColorOnPrimary">@android:color/white</color>

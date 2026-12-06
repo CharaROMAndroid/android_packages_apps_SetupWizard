@@ -26,12 +26,12 @@
     <string name="setup_location">Servizis di localizazion</string>
     <string name="location_access_summary"><b>Permet aes aplicazions che a àn domandât la tô autorizazion</b> di doprâ informazions su la tô posizion. Chest al pues includi la tô posizion atuâl e chês di prime.</string>
     <string name="location_agps_access_summary">Cuant che la gjeolocalizazion e je ative, <b>discjame di internet i dâts di assistence satelitâr</b>, che a puedin miorâ une vore lis prestazions di inviament dal GPS.</string>
-    <string name="update_recovery_title">Inzorne Recovery di crDroid</string>
-    <string name="update_recovery_description">Al inzorne il Recovery di crDroid al prin inviament sucessîf di ogni inzornament.</string>
+    <string name="update_recovery_title">Inzorne Recovery di CharaROM</string>
+    <string name="update_recovery_description">Al inzorne il Recovery di CharaROM al prin inviament sucessîf di ogni inzornament.</string>
     <string name="update_recovery_warning">Recovery al vignarà inzornât a pene che tu finissis la configurazion. Se tu desideris tignîlu intat, disative cheste funzionalitât.</string>
-    <string name="update_recovery_setting">Inzorne il Recovery di crDroid adun cul SO</string>
+    <string name="update_recovery_setting">Inzorne il Recovery di CharaROM adun cul SO</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Funzionalitâts di crDroid</string>
+    <string name="setup_services">Funzionalitâts di CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Dopre i botons virtuâi sul schermi</b> invezit di chei fisics.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigazion</string>
@@ -43,4 +43,5 @@
     <string name="theme_summary">Il teme scûr al dopre un fonts neri par aumentâ la durade de cjarie de batarie su cualchi schermi</string>
     <string name="dark">Scûr</string>
     <string name="light">Clâr</string>
-    </resources>
+    <string name="nothing_here">Rence ca... Squasi come se volessin dî che no vin telemetrie. Strangul, no?</string>
+</resources>

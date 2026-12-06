@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">كۈچەيتىلگەن ئورۇن ئۇچۇرى</string>
     <string name="location_access_summary"><b>سىز ھوقۇق بەرگەن ئەپنىڭ</b> سىزنىڭ ئورۇن ئۇچۇرىڭىزنى ئىشلىتىشكە يول قويۇش، بۇ بەلكىم سىزنىڭ ھازىرقى ۋە ئۆتمۈشتىكى ئۇچۇرىڭىزنى ئۆز ئىچىگە ئېلىشى مۇمكىن.</string>
     <string name="location_agps_access_summary">ئورۇن ئوچۇق بولغاندا، <b>ئىنتېرنېتتىن سۈنئىي ھەمراھ قوشۇمچە سانلىق مەلۇماتىنى چۈشۈرىدۇ</b>، بۇ GPS نىڭ قوزغىلىش ئۈنۈمىنى زور دەرىجىدە ئۆستۈرىدۇ.</string>
-    <string name="update_recovery_title">crDroid ئەسلىگە كەلتۈرۈشنى يېڭىلا</string>
-    <string name="update_recovery_description">ھەر قېتىم يېڭىلانغاندىن كېيىن تۇنجى قېتىم قوزغالغاندا crDroid ئەسلىگە كەلتۈرۈشنى يېڭىلايدۇ.</string>
+    <string name="update_recovery_title">CharaROM ئەسلىگە كەلتۈرۈشنى يېڭىلا</string>
+    <string name="update_recovery_description">ھەر قېتىم يېڭىلانغاندىن كېيىن تۇنجى قېتىم قوزغالغاندا CharaROM ئەسلىگە كەلتۈرۈشنى يېڭىلايدۇ.</string>
     <string name="update_recovery_warning">ئەسلىگە كەلتۈرۈشنى تەڭشەش تاماملانغان ھامان يېڭىلايدۇ. ئەگەر ئۇنى ساقلاپ قالماقچى بولسىڭىز، بۇ ئىقتىدارنى چەكلەڭ.</string>
-    <string name="update_recovery_setting">crDroid يېڭىلاشنى مەشغۇلات سىستېمىسى بىلەن بىللە يېڭىلايدۇ</string>
+    <string name="update_recovery_setting">CharaROM يېڭىلاشنى مەشغۇلات سىستېمىسى بىلەن بىللە يېڭىلايدۇ</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid ئىقتىدارلىرى</string>
+    <string name="setup_services">CharaROM ئىقتىدارلىرى</string>
     <string name="services_os_nav_keys_label"><b>مەۋھۇم كونۇپكىنى</b> ھەقىقىي كونۇپكىنىڭ ئورنىغا ئالماشتۇرۇش.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">يولباشچى</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">ئۈستىگە سىيرىلسا باش ئېكرانغا قايتىدۇ</string>
     <string name="tap_home_to_go_home">ئوتتۇرىدىكى يولباشچى سىنبەلگە چېكىلسە باش ئېكرانغا قايتىدۇ</string>
     <string name="press_center_to_go_home">ئوتتۇرىدىكى توپچە چېكىلسە باش ئېكرانغا قايتىدۇ</string>
+    <string name="nothing_here">بۇ يەردە ھېچنەرسە يوق... خۇددى بىز تېلېمېتىرىيىمىز يوق دېمەكچى بولۇۋاتقاندەكلا. غەلىتە، شۇنداق ئەمەسمۇ؟</string>
 </resources>

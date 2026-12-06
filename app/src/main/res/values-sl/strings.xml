@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Izboljšana lokacija</string>
     <string name="location_access_summary"><b>Dovolite aplikacijam, ki so zahtevale vaše dovoljenje</b>, da uporabijo podatke o vaši lokaciji. To lahko vključuje vašo trenutno lokacijo in prejšnje.</string>
     <string name="location_agps_access_summary">Ko je lokacija vklopljena, <b>prenesi pomožne podatke satelita iz interneta</b>, kateri lahko močno izboljšajo zagonsko zmogljivost GPS-a</string>
-    <string name="update_recovery_title">Posodobi obnovitev crDroid</string>
-    <string name="update_recovery_description">Posodobi obnovitev crDroid ob prvem zagonu vsake posodobitve.</string>
+    <string name="update_recovery_title">Posodobi obnovitev CharaROM</string>
+    <string name="update_recovery_description">Posodobi obnovitev CharaROM ob prvem zagonu vsake posodobitve.</string>
     <string name="update_recovery_warning">Obnovitev bo posodobljena takoj, ko zaključite namestitev. Če jo želite ohraniti nedotaknjeno, onemogočite to funkcijo.</string>
-    <string name="update_recovery_setting">Posodobi obnovitev crDroid poleg OS-a</string>
+    <string name="update_recovery_setting">Posodobi obnovitev CharaROM poleg OS-a</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid funkcije</string>
+    <string name="setup_services">CharaROM funkcije</string>
     <string name="services_os_nav_keys_label"><b>Uporabite zaslonske tipke za krmarjenje</b> namesto fizičnih tipk.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Krmarjenje</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Potegnite gor za domov</string>
     <string name="tap_home_to_go_home">Tapnite sredinsko navigacijsko ikono za domov</string>
     <string name="press_center_to_go_home">Pritisnite sredinski gumb za domov</string>
+    <string name="nothing_here">Tukaj ni ničesar... Skoraj tako, kot da poskušamo povedati, da nimamo telemetrije. Čudno, kajne?</string>
 </resources>

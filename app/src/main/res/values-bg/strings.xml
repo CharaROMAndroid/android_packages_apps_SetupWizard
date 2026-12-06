@@ -26,12 +26,12 @@
     <string name="setup_location">Услуги за местоположение</string>
     <string name="location_access_summary"><b>Разреши приложения, които са поискали разрешение</b> за да използва информацията за вашето местоположение. Това може да включва текущото местоположение и последните места.</string>
     <string name="location_agps_access_summary">Когато местоположението е включено, <b>изтегли помощна сателитна информация от интернет</b>, за да повиши продуктивността на GPS при стартиране.</string>
-    <string name="update_recovery_title">Актуализиране на crDroid Recovery</string>
-    <string name="update_recovery_description">Актуализира crDroid Recovery при първо зареждане след всяка актуализация.</string>
+    <string name="update_recovery_title">Актуализиране на CharaROM Recovery</string>
+    <string name="update_recovery_description">Актуализира CharaROM Recovery при първо зареждане след всяка актуализация.</string>
     <string name="update_recovery_warning">Recovery ще се актуализира веднага щом завършите настройката. Ако искате да го запазите непокътнат, деактивирайте тази функция.</string>
-    <string name="update_recovery_setting">Актуализирайте crDroid Recovery заедно с операционната система</string>
+    <string name="update_recovery_setting">Актуализирайте CharaROM Recovery заедно с операционната система</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid функции</string>
+    <string name="setup_services">CharaROM функции</string>
     <string name="services_os_nav_keys_label"><b>Използване на клавишите за навигация на екрана</b> вместо хардуерните бутони.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Ориентиране</string>
@@ -43,4 +43,5 @@
     <string name="theme_summary">Тъмна тема използва черен фон, за да пести батерия при някои екрани</string>
     <string name="dark">Тъмен</string>
     <string name="light">Светъл</string>
-    </resources>
+    <string name="nothing_here">Тук няма нищо... Почти сякаш се опитваме да кажем, че нямаме телеметрия. Странно, нали?</string>
+</resources>

@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">增强位置信息</string>
     <string name="location_access_summary"><b>允许得到您授权的应用</b>使用您的位置信息，可能包括您当前的位置和过去的位置。</string>
     <string name="location_agps_access_summary">当位置信息开启时，<b>将会从互联网下载卫星辅助数据</b>，这将大幅提升 GPS 的启动性能。</string>
-    <string name="update_recovery_title">更新 crDroid 恢复</string>
-    <string name="update_recovery_description">每次更新后在第一次启动时更新 crDroid 恢复。</string>
+    <string name="update_recovery_title">更新 CharaROM 恢复</string>
+    <string name="update_recovery_description">每次更新后在第一次启动时更新 CharaROM 恢复。</string>
     <string name="update_recovery_warning">恢复程序将在完成安装后立即更新。若要保持恢复程序不变，请禁用此功能。</string>
-    <string name="update_recovery_setting">与操作系统一起更新 crDroid 恢复</string>
+    <string name="update_recovery_setting">与操作系统一起更新 CharaROM 恢复</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid 功能</string>
+    <string name="setup_services">CharaROM 功能</string>
     <string name="services_os_nav_keys_label"><b>使用虚拟导航键</b>替代实体按键。</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">导航栏</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">向上滑动即可转到主屏幕</string>
     <string name="tap_home_to_go_home">点击中间的导航图标返回首页</string>
     <string name="press_center_to_go_home">按下中间按钮返回主页</string>
+    <string name="nothing_here">这里空空如也……就像我们想表达自己完全没有遥测数据一样。很奇怪吧？</string>
 </resources>

@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Suíomh feabhsaithe</string>
     <string name="location_access_summary"><b>Ceadaigh d’aipeanna a d’iarr do chead</b> do chuid faisnéise suímh a úsáid. Seans go n-áireofaí anseo do shuíomh reatha agus láithreacha san am a chuaigh thart.</string>
     <string name="location_agps_access_summary">Nuair atá an suíomh ar siúl, <b>íoslódáil sonraí cúnaimh satailíte ón idirlíon</b>, rud a d\'fhéadfadh feabhas mór a chur ar fheidhmíocht tosaithe GPS.</string>
-    <string name="update_recovery_title">Nuashonraigh Aisghabháil crDroid</string>
-    <string name="update_recovery_description">Nuashonruithe Aisghabháil crDroid ar an gcéad tosaithe tar éis gach nuashonraithe.</string>
+    <string name="update_recovery_title">Nuashonraigh Aisghabháil CharaROM</string>
+    <string name="update_recovery_description">Nuashonruithe Aisghabháil CharaROM ar an gcéad tosaithe tar éis gach nuashonraithe.</string>
     <string name="update_recovery_warning">Déanfar aisghabháil a nuashonrú chomh luath agus a chríochnaíonn tú an socrú. Más mian leat é a choinneáil slán, díchumasaigh an ghné seo.</string>
-    <string name="update_recovery_setting">Nuashonraigh Aisghabháil crDroid taobh leis an OS</string>
+    <string name="update_recovery_setting">Nuashonraigh Aisghabháil CharaROM taobh leis an OS</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid gnéithe</string>
+    <string name="setup_services">CharaROM gnéithe</string>
     <string name="services_os_nav_keys_label"><b>Úsáid eochracha nascleanúna scáileáin</b> in ionad eochracha crua-earraí.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Nascleanúint</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Svaidhpeáil suas chun dul abhaile</string>
     <string name="tap_home_to_go_home">Tapáil an deilbhín nascleanúna lár chun dul abhaile</string>
     <string name="press_center_to_go_home">Brúigh an cnaipe lárnach chun dul abhaile</string>
+    <string name="nothing_here">Níl faic anseo... Beagnach mar a bheadh muid ag iarraidh a rá nach bhfuil aon teiliméadracht againn. Aisteach, nach ea?</string>
 </resources>

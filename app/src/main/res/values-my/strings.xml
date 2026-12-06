@@ -33,4 +33,5 @@
     <string name="gesture_navigation">လက်ဟန်ဖြင့် လမ်းညွှန်ခြင်း</string>
     <string name="navbar_navigation">ခလုတ် ၃ ခု ဖြင့် လမ်းညွှန်ခြင်း</string>
     <string name="hide_gesture_hint">လက်ဟန်ဖြင့် လမ်းညွှန်ခြင်းအကူကိုပိတ်မည်</string>
+    <string name="nothing_here">ဒီမှာ ဘာမှမရှိပါ... ကျွန်တော်တို့မှာ တယ်လီမီထရီ မရှိဘူးလို့ ပြောဖို့ ကြိုးစားနေသလိုပါပဲ။ ထူးဆန်းတယ် မဟုတ်လား?</string>
 </resources>

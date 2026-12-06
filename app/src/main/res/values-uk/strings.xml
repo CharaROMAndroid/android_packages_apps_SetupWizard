@@ -40,4 +40,5 @@
     <string name="gesture_navigation">Навігація жестами</string>
     <string name="navbar_navigation">Навігація трьома кнопками</string>
     <string name="hide_gesture_hint">Ховати панель навігації жестами</string>
+    <string name="nothing_here">Тут нічого немає... Майже так, ніби ми намагаємося сказати, що у нас немає телеметрії. Дивно, чи не так?</string>
 </resources>

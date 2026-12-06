@@ -22,4 +22,5 @@
     <string name="setup_location">Atrašanās vietas pakalpojumi</string>
     <string name="location_access_summary"><b>Atļaut lietotnēm kas ir lūgušas atļauju</b> izmantot Jūsu atrašanās vietu. Tas var ietvert Jūsu pašreizējo atrašanās vietu vai kādu no iepriekšējām.</string>
     <string name="services_os_nav_keys_label"><b>Izmantot ekrānā redzamos navigācijas taustiņus</b> fizisko taustiņu vietā.</string>
+    <string name="nothing_here">Šeit nekā nav... Gandrīz tā, it kā mēs mēģinātu pateikt, ka mums nav telemetrijas. Dīvaini, vai ne?</string>
 </resources>
