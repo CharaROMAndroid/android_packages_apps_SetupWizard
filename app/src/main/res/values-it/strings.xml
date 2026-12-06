@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Geolocalizzazione migliorata</string>
     <string name="location_access_summary"><b>Consenti alle applicazioni che hanno chiesto la tua autorizzazione</b> di utilizzare informazioni sulla tua posizione. Ciò può includere la tua posizione attuale e quelle precedenti.</string>
     <string name="location_agps_access_summary">Quando la geolocalizzazione è attiva, <b>scarica da internet i dati di assistenza satellitare</b>, che possono migliorare notevolmente le prestazioni di avvio del GPS.</string>
-    <string name="update_recovery_title">Aggiorna recovery crDroid</string>
-    <string name="update_recovery_description">Aggiorna la recovery crDroid al primo avvio successivo ad ogni aggiornamento.</string>
+    <string name="update_recovery_title">Aggiorna recovery CharaROM</string>
+    <string name="update_recovery_description">Aggiorna la recovery CharaROM al primo avvio successivo ad ogni aggiornamento.</string>
     <string name="update_recovery_warning">La recovery verrà aggiornata non appena terminerai la configurazione. Se desideri mantenerla intatta, disabilita questa funzione.</string>
-    <string name="update_recovery_setting">Aggiorna la recovery crDroid insieme al sistema operativo</string>
+    <string name="update_recovery_setting">Aggiorna la recovery CharaROM insieme al sistema operativo</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Funzioni crDroid</string>
+    <string name="setup_services">Funzioni CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Usa i pulsanti virtuali a schermo</b> invece di quelli fisici.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigazione</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Scorri verso l\'alto per andare alla schermata home</string>
     <string name="tap_home_to_go_home">Tocca il pulsante centrale della barra di navigazione per andare alla schermata home</string>
     <string name="press_center_to_go_home">Premi il pulsante centrale per andare alla schermata home</string>
+    <string name="nothing_here">Niente qui... Quasi come se stessimo cercando di dire che non abbiamo telemetria. Strano, vero?</string>
 </resources>

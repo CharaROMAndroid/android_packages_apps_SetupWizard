@@ -32,4 +32,5 @@
     <string name="services_find_privacy_policy">您可以在其他裝置上瀏覽以下網址以閱讀私隱政策：</string>
     <string name="services_help_improve_cm">協助改善 <xliff:g id="name" example="crDroid">%s</xliff:g></string>
     <string name="services_os_nav_keys_label"><b>使用虛擬按鍵</b>而非實體按鍵。</string>
+    <string name="nothing_here">呢度咩都冇……好似我哋想表達自己完全冇遙測數據噉。好奇怪，係咪？</string>
 </resources>

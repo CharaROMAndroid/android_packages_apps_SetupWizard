@@ -22,4 +22,5 @@
     <string name="setup_location">Standuertservicer</string>
     <string name="location_access_summary"><b>Appen déi deng Berechtegung gefrot hunn</b> den Zougrëff op d\'Standuertinformatiounen erlaben. Dat ka fir den aktuelle Standuert an och fir fréier Standuerter gëllen.</string>
     <string name="services_os_nav_keys_label"><b>Schierm-Navigatiounstasten</b> amplaz Hardwaretaste benotzen.</string>
+    <string name="nothing_here">Hei ass näischt... Bal wéi wa mir probéiere géife soen, datt mir keng Telemetrie hunn. Komesch, oder?</string>
 </resources>

@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Βελτιωμένη τοποθεσία</string>
     <string name="location_access_summary"><b>Επιτρέπει σε εφαρμογές που έχουν ζητήσει την άδειά σας</b> να χρησιμοποιήσουν τις πληροφορίες τοποθεσίας σας. Αυτό μπορεί να περιλαμβάνει την τρέχουσα και τις προηγούμενες τοποθεσίες σας.</string>
     <string name="location_agps_access_summary">Όταν η τοποθεσία είναι ενεργοποιημένη, <b>λήψη δεδομένων δορυφορικής βοήθειας από το διαδίκτυο</b>, τα οποία μπορούν να βελτιώσουν σημαντικά την απόδοση εκκίνησης GPS.</string>
-    <string name="update_recovery_title">Ενημέρωση crDroid Recovery</string>
-    <string name="update_recovery_description">Ενημέρωση της crDroid Recovery στην πρώτη εκκίνηση μετά από κάθε ενημέρωση.</string>
+    <string name="update_recovery_title">Ενημέρωση CharaROM Recovery</string>
+    <string name="update_recovery_description">Ενημέρωση της CharaROM Recovery στην πρώτη εκκίνηση μετά από κάθε ενημέρωση.</string>
     <string name="update_recovery_warning">Η Recovery θα ενημερωθεί μόλις ολοκληρώσετε τη ρύθμιση. Αν θέλετε να κρατήσετε την τρέχουσα recovery, απενεργοποιήστε αυτή την επιλογή.</string>
-    <string name="update_recovery_setting">Ενημέρωση crDroid Recovery παράλληλα με το λειτουργικό σύστημα</string>
+    <string name="update_recovery_setting">Ενημέρωση CharaROM Recovery παράλληλα με το λειτουργικό σύστημα</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Χαρακτηριστικά crDroid</string>
+    <string name="setup_services">Χαρακτηριστικά CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Κάντε χρήση των πλήκτρων πλοήγησης της οθόνης</b> αντί των φυσικών πλήκτρων.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Πλοήγηση</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Σύρετε προς τα πάνω για την αρχική σελίδα</string>
     <string name="tap_home_to_go_home">Πατήστε το κεντρικό εικονίδιο πλοήγησης για την αρχική σελίδα</string>
     <string name="press_center_to_go_home">Πατήστε το κεντρικό κουμπί για την αρχική σελίδα</string>
+    <string name="nothing_here">Τίποτα εδώ... Σχεδόν σαν να προσπαθούμε να πούμε ότι δεν έχουμε τηλεμετρία. Περίεργο, έτσι;</string>
 </resources>

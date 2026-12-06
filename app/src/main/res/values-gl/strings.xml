@@ -22,10 +22,11 @@
     <string name="intro_restore_button">Restaurar dende a copia de seguranza</string>
     <string name="setup_location">Servizos de localización</string>
     <string name="location_access_summary"><b>Permite que as aplicacións se teñen o teu permiso</b> utilicen a información sobre a túa localización, o que pode incluír á presente e ás pasadas.</string>
-    <string name="update_recovery_title">Actualizar Recuperador de crDroid</string>
-    <string name="update_recovery_description">Actualiza o Recuperador do crDroid no primeiro arranque despois de cada actualización.</string>
+    <string name="update_recovery_title">Actualizar Recuperador de CharaROM</string>
+    <string name="update_recovery_description">Actualiza o Recuperador do CharaROM no primeiro arranque despois de cada actualización.</string>
     <string name="update_recovery_warning">O Recuperador actualizarase axiña que remates a configuración. Se desexas mantelo intacto, desactiva esta función.</string>
-    <string name="update_recovery_setting">Actualizar o Recuperador de crDroid xunto co sistema operativo</string>
-    <string name="setup_services">Actualizacións de crDroid</string>
+    <string name="update_recovery_setting">Actualizar o Recuperador de CharaROM xunto co sistema operativo</string>
+    <string name="setup_services">Actualizacións de CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Usar as teclas de navegación</b> en vez das do hardware.</string>
-    </resources>
+    <string name="nothing_here">Non hai nada aquí... Case coma se estivésemos tentando dicir que non temos telemetría. Raro, non?</string>
+</resources>

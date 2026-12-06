@@ -26,12 +26,12 @@
     <string name="setup_location">இருப்பிடப் பணிவிடைகள்</string>
     <string name="location_access_summary">உமது இருப்பிடத் தகவலைப் பயன்படுத்த, <b>உமது அனுமதி கேட்ட பயன்பாடுகளை அனுமதிக்கவும்.</b> இதில் உமது தற்போதைய இருப்பிடமும் கடந்த கால இருப்பிடங்களும் அடங்கலாம்.</string>
     <string name="location_agps_access_summary">இருப்பிடம் இயக்கப்பட்டிருக்கும்போது, ​​<b>இணையத்திலிருந்து செயற்கைக்கோள் உதவித் தரவைப் பதிவிறக்கவும்</b>, இது GPS தொடக்க செயற்திறனை பெரிதும் மேம்படுத்தும்.</string>
-    <string name="update_recovery_title">crDroid மீட்டெடுப்பைப் புதுப்பிக்க</string>
-    <string name="update_recovery_description">ஒவ்வொரு புதுப்பித்தலுக்குப் பிறகு முதற்தொடக்கத்தில் crDroid மீட்டெடுப்பைப் புதுப்பிக்கிறது.</string>
+    <string name="update_recovery_title">CharaROM மீட்டெடுப்பைப் புதுப்பிக்க</string>
+    <string name="update_recovery_description">ஒவ்வொரு புதுப்பித்தலுக்குப் பிறகு முதற்தொடக்கத்தில் CharaROM மீட்டெடுப்பைப் புதுப்பிக்கிறது.</string>
     <string name="update_recovery_warning">நீர் அமைப்பை முடித்தவுடனே மீட்டெடுப்பு புதுப்பிக்கப்படும். அப்படியே வைக்க வேண்டுமானால், இச்சிறப்பியலை முடக்குக.</string>
-    <string name="update_recovery_setting">OS உடன் இணைந்து crDroid மீட்டெடுப்பைப் புதுப்பிக்க</string>
+    <string name="update_recovery_setting">OS உடன் இணைந்து CharaROM மீட்டெடுப்பைப் புதுப்பிக்க</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid சிறப்பியல்புகள்</string>
+    <string name="setup_services">CharaROM சிறப்பியல்புகள்</string>
     <string name="services_os_nav_keys_label">வன்பொருள் விசைகளுக்குப் பதிலாகத் <b>திரையில் வழிசெலுத்தல் விசைகளைப் பயன்படுத்துக</b>.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">வழிசெலுத்தல்</string>
@@ -43,4 +43,5 @@
     <string name="theme_summary">இருள் தோற்றம், சில திரைகளில் மின்கலம் நீண்ட நேரம் நீடிக்கும் வகையில், கருப்புப் பின்னணியைப் பயன்படுத்துகிறது</string>
     <string name="dark">இருள்</string>
     <string name="light">வெளிர்</string>
-    </resources>
+    <string name="nothing_here">இங்கே ஒன்றுமில்லை... எங்களிடம் டெலிமெட்ரி இல்லை என்று சொல்வது போல இருக்கிறது. விசித்திரமாக இருக்கிறது, இல்லையா?</string>
+</resources>

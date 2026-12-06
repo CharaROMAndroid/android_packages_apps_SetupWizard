@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Locație îmbunătățită</string>
     <string name="location_access_summary"><b>Permite aplicațiilor care au cerut permisiunea</b> să utilizeze informațiile despre locația dvs. Aceasta poate include locația curentă și locațiile precedente.</string>
     <string name="location_agps_access_summary">Când locația este activată, <b>descarcă date de asistență prin satelit de pe internet</b>, ceea ce poate îmbunătăți considerabil performanța de pornire a GPS-ului.</string>
-    <string name="update_recovery_title">Actualizează crDroid Recovery</string>
-    <string name="update_recovery_description">Actualizează crDroid Recovery la prima pornire după fiecare actualizare.</string>
+    <string name="update_recovery_title">Actualizează CharaROM Recovery</string>
+    <string name="update_recovery_description">Actualizează CharaROM Recovery la prima pornire după fiecare actualizare.</string>
     <string name="update_recovery_warning">Meniul de recuperare va fi actualizat imediat ce terminați configurarea. Dacă doriți să îl păstrați intact, dezactivați această caracteristică.</string>
-    <string name="update_recovery_setting">Actualizați crDroid Recovery alături de OS</string>
+    <string name="update_recovery_setting">Actualizați CharaROM Recovery alături de OS</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Caracteristici crDroid</string>
+    <string name="setup_services">Caracteristici CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Utilizează tastele de navigare de pe ecran</b> în locul tastelor fizice.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigare</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Glisați în sus pentru a merge acasă</string>
     <string name="tap_home_to_go_home">Atingeți pictograma de navigare din centru pentru a merge acasă</string>
     <string name="press_center_to_go_home">Apăsaţi butonul din centru pentru a merge acasă</string>
+    <string name="nothing_here">Nimic aici... Aproape ca și cum am încerca să spunem că nu avem telemetrie. Ciudat, nu-i așa?</string>
 </resources>

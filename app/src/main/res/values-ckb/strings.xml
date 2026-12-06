@@ -51,12 +51,12 @@
     <string name="location_agps_access_title">شوێنی باشترکراو</string>
     <string name="location_access_summary"><b>ڕێپێدان بدە بەو بەرنامانەی داوایان کردووە</b> بۆ بەکارهێنانی شوێنەکەت. ئەمە ڕێگەیان پێ دەدات شوێنی ئێستا و ڕابردووت دیاری بکەن.</string>
     <string name="location_agps_access_summary">کاتێک شوێن چالاکە، <b>داتای هاوکاری مانگی دەستکرد لە ئینتەرنێتەوە دابەزێنە</b>، کە دەبێتە هۆی باشترکردنی خێرایی دەستپێکردنی GPS.</string>
-    <string name="update_recovery_title">نوێکردنەوەی crDroid Recovery</string>
-    <string name="update_recovery_description">پاش هەر نوێکردنەوەیەک، لە یەکەم پێکردنەوەدا crDroid Recovery نوێ دەبێتەوە.</string>
+    <string name="update_recovery_title">نوێکردنەوەی CharaROM Recovery</string>
+    <string name="update_recovery_description">پاش هەر نوێکردنەوەیەک، لە یەکەم پێکردنەوەدا CharaROM Recovery نوێ دەبێتەوە.</string>
     <string name="update_recovery_warning">دوای تەواوبوونی ڕێکخستنەکان، Recovery نوێ دەکرێتەوە. ئەگەر دەتەوێت وەک خۆی بمێنێتەوە، ئەم تایبەتمەندییە ناچالاک بکە.</string>
     <string name="update_recovery_setting">نوێکردنەوەی Recovery هاوشانی سیستم</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">تایبەتمەندییەکانی crDroid</string>
+    <string name="setup_services">تایبەتمەندییەکانی CharaROM</string>
 
     <string name="services_os_nav_keys_label"><b>بەکارهێنانی دوگمەکانی سەر ڕوونما</b> لە جیاتی دوگمەکانی ڕەقەکاڵا.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
@@ -76,4 +76,5 @@
     <string name="swipe_up_to_go_home">بۆ سەرەوە بخلیسکێنە بۆ چوونە سەرەتا</string>
     <string name="tap_home_to_go_home">دەست لە وێنۆچکەی ناوەڕاستی ڕێدۆزی بدە بۆ چوونە سەرەتا</string>
     <string name="press_center_to_go_home">دوگمەی ناوەڕاست دابگرە بۆ چوونە سەرەتا</string>
+    <string name="nothing_here">هیچ شتێک لێرە نییە... وەک ئەوەی بمانەوێت بڵێین هیچ تەلەمەتریمان نییە. سەیرە، وانییە؟</string>
 </resources>

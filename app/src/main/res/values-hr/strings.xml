@@ -32,4 +32,5 @@
     <string name="update_recovery_setting">Ažuriraj CharaROM Recovery zajedno sa OS</string>
     <string name="setup_services">Značajke CharaROM-a</string>
     <string name="services_os_nav_keys_label"><b>Koristite navigacijske tipke na zaslonu</b>umjesto hardverskih tipki.</string>
+    <string name="nothing_here">Ovdje nema ničega... Gotovo kao da pokušavamo reći da nemamo telemetriju. Čudno, zar ne?</string>
 </resources>

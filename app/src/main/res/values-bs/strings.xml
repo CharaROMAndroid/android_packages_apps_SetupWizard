@@ -5,4 +5,5 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="nothing_here">Ovdje nema ničega... Gotovo kao da pokušavamo reći da nemamo telemetriju. Čudno, zar ne?</string>
 </resources>

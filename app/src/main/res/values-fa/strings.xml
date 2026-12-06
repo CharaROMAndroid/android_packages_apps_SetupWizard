@@ -46,10 +46,10 @@
     <string name="location_agps_access_title">موقعیت مکانی بهبودیافته</string>
     <string name="location_access_summary"><b>به برنامه‌هایی که درخواست مکان می‌کنند اجازه دهید</b> از اطلاعات مکان شما استفاده کنند. ممکن است این استفاده شامل مکان فعلی و قبلی شما باشد.</string>
     <string name="location_agps_access_summary">وقتی مکان روشن است، <b>داده های کمک ماهواره را از اینترنت بارگیری کنید</b> که می تواند عملکرد راه‌اندازی GPS را تا حد زیادی بهبود بخشد.</string>
-    <string name="update_recovery_title">به‌روزرسانی ریکاوری crDroid</string>
-    <string name="update_recovery_description">به روزرسانی ریکاوری crDroid در اولین بوت پس از هر بروزرسانی.</string>
+    <string name="update_recovery_title">به‌روزرسانی ریکاوری CharaROM</string>
+    <string name="update_recovery_description">به روزرسانی ریکاوری CharaROM در اولین بوت پس از هر بروزرسانی.</string>
     <string name="update_recovery_warning">به محض پایان راه‌اندازی، ریکاوری به روز می شود. اگر می خواهید آن را دست نخورده نگه دارید، این ویژگی را غیرفعال کنید.</string>
-    <string name="update_recovery_setting">ریکاوری crDroid را در کنار سیستم عامل به روز کنید</string>
+    <string name="update_recovery_setting">ریکاوری CharaROM را در کنار سیستم عامل به روز کنید</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
     <string name="setup_services">ویژگی‌های لینیِج اواِس</string>
 
@@ -71,4 +71,5 @@
     <string name="swipe_up_to_go_home">بالا کشیدن برای رفتن به خانه</string>
     <string name="tap_home_to_go_home">برای رفتن به خانه، روی نماد ناوبری مرکزی ضربه بزنید</string>
     <string name="press_center_to_go_home">برای رفتن به خانه، دکمه وسط را فشار دهید</string>
-    </resources>
+    <string name="nothing_here">هیچی اینجا نیست... تقریباً مثل اینکه داریم سعی می‌کنیم بگیم تله‌متری نداریم. عجیبه، مگه نه؟</string>
+</resources>

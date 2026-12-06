@@ -28,4 +28,5 @@
     <string name="update_recovery_title">อัปเดตรุ่น CharaROM Recovery</string>
     <string name="setup_services">คุณสมบัติ CharaROM</string>
     <string name="services_os_nav_keys_label"><b>ใช้แถบนำทาง</b> แทนการใช้ปุ่มบนอุปกรณ์</string>
+    <string name="nothing_here">ไม่มีอะไรที่นี่เลย... เกือบเหมือนเรากำลังจะบอกว่าเราไม่มีเทเลเมทรี แปลกดีใช่ไหมล่ะ?</string>
 </resources>

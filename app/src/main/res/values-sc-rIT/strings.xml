@@ -20,9 +20,9 @@
     <string name="intro_restore_title">Recùpera aplicatziones e datos</string>
     <string name="intro_restore_subtitle">Si tenes una còpia de seguresa cun Seedvault dae <xliff:g id="name" example="crDroid">%s</xliff:g> o cale si siat àteru sistema operativu, dda podes recuperare inoghe.</string>
     <string name="setup_location">Servìtzios de positzione</string>
-    <string name="update_recovery_title">Atualizatzione de recùperu de crDroid</string>
+    <string name="update_recovery_title">Atualizatzione de recùperu de CharaROM</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Funtziones crDroid</string>
+    <string name="setup_services">Funtziones CharaROM</string>
     <string name="services_os_nav_keys_label"><b>Imprea is teclas de navigatzione in ischermu</b> imbetzes de is teclas fìsicas.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigatzione</string>
@@ -34,4 +34,5 @@
     <string name="theme_summary">Su tema iscuru impreat un\'isfundu nieddu pro agiudare chi sa bateria abarret biva prus a longu in tzertos ischermos</string>
     <string name="dark">Iscuru</string>
     <string name="light">Craru</string>
-    </resources>
+    <string name="nothing_here">Nudda inoghe... Cuasi comente si fìghimus chirchende de nàrrere chi no amus telemetria. Raru, no?</string>
+</resources>

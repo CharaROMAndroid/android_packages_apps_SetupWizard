@@ -6,4 +6,5 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="sim_locale_changed">%1$s SIM detectada</string>
+    <string name="nothing_here">No hay nada aquí... Casi como si intentáramos decir que no tenemos telemetría. Raro, ¿verdad?</string>
 </resources>

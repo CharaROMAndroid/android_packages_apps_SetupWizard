@@ -26,4 +26,5 @@
     <string name="location_access_summary"><b>Laat programme toe wat jou toestemming gevra het</b> om jou ligging inligting te gebruik. Dit kan jou huidige ligging en plekke asook liggings en plekke uit die verlede insluit.</string>
     <string name="setup_services">CharaROM kenmerke</string>
     <string name="services_os_nav_keys_label"><b>Gebruik skerm navigasie sleutels</b> in plaas van hardeware sleutels.</string>
+    <string name="nothing_here">Niks hier nie... Amper asof ons probeer sê ons het nie telemetrie nie. Vreemd, nè?</string>
 </resources>

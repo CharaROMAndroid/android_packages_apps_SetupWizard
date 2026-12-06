@@ -26,12 +26,12 @@
     <string name="setup_location">定位服務</string>
     <string name="location_access_summary"><b>允許您許可的應用程式</b>使用您的定位資訊。可能包括您目前和過去的位置。</string>
     <string name="location_agps_access_summary">定位功能啟用後<b>將從網路上下載衛星輔助定位資料</b>，藉此增加定位的準確度及效能。</string>
-    <string name="update_recovery_title">更新 crDroid Recovery</string>
-    <string name="update_recovery_description">每次更新後，在第一次啟動時更新 crDroid Recovery。</string>
+    <string name="update_recovery_title">更新 CharaROM Recovery</string>
+    <string name="update_recovery_description">每次更新後，在第一次啟動時更新 CharaROM Recovery。</string>
     <string name="update_recovery_warning">一旦安裝完成，Recovery 就會更新。如果您希望保持原樣，請停用此功能。</string>
-    <string name="update_recovery_setting">與系統一起更新 crDroid Recovery</string>
+    <string name="update_recovery_setting">與系統一起更新 CharaROM Recovery</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid 功能</string>
+    <string name="setup_services">CharaROM 功能</string>
     <string name="services_os_nav_keys_label"><b>使用虛擬按鍵</b>替代實體按鍵。</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">導航欄</string>
@@ -43,4 +43,5 @@
     <string name="theme_summary">深色佈景主題使用黑色背景，在某些螢幕上可延長電池續航時間</string>
     <string name="dark">深色</string>
     <string name="light">淺色</string>
-    </resources>
+    <string name="nothing_here">這裡什麼都沒有……就像我們想表達自己完全沒有遙測資料一樣。很奇怪吧？</string>
+</resources>

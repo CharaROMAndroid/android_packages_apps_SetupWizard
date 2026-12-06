@@ -26,4 +26,5 @@
     <string name="update_recovery_title">Uuenda CharaROM Recoveryt</string>
     <string name="update_recovery_setting">Uuenda CharaROM Recoveryt koos OSiga</string>
     <string name="services_os_nav_keys_label"><b>Kasuta ekraanil olevaid navigeerimisklahve</b> riistvaraliste nuppude asemel.</string>
+    <string name="nothing_here">Siin pole midagi... Peaaegu nagu üritaksime öelda, et meil pole telemeetriat. Kummaline, eks?</string>
 </resources>

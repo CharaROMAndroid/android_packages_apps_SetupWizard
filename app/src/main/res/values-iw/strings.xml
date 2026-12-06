@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">מיקום משופר</string>
     <string name="location_access_summary"><b>אפשר ליישומים שביקשו את רשותך</b> להשתמש במידע על מיקומך. הפעולה עשויה לכלול את מיקומך הנוכחי ומיקומים קודמים.</string>
     <string name="location_agps_access_summary">כאשר המיקום פועל, <b> הורדת נתוני סיוע לווייני מהאינטרנט </b>, שיכולים לשפר מאוד את ביצועי ההפעלה של ה- GPS.</string>
-    <string name="update_recovery_title">עדכון ה-Recovery של crDroid</string>
-    <string name="update_recovery_description">עדכן את ה- Recovery של crDroid באתחול הראשון לאחר כל עדכון.</string>
+    <string name="update_recovery_title">עדכון ה-Recovery של CharaROM</string>
+    <string name="update_recovery_description">עדכן את ה- Recovery של CharaROM באתחול הראשון לאחר כל עדכון.</string>
     <string name="update_recovery_warning">ה-Recovery יעודכן מיד לאחר סיום ההתקנה. אם אין ברצונך לעדכן אותו, יש להשבית אפשרות זו.</string>
-    <string name="update_recovery_setting">עדכון Recovery של crDroid יחד עם מערכת ההפעלה</string>
+    <string name="update_recovery_setting">עדכון Recovery של CharaROM יחד עם מערכת ההפעלה</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">תכונות crDroid</string>
+    <string name="setup_services">תכונות CharaROM</string>
 
     <string name="services_os_nav_keys_label"><b>השתמש במקשי הניווט במסך</b> במקום במקשים הפיזיים.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
@@ -71,4 +71,5 @@
     <string name="swipe_up_to_go_home">החלקה למעלה תוביל אותך למסך הבית</string>
     <string name="tap_home_to_go_home">הקשה על סמל הניווט האמצעי תוביל אותך למסך הבית</string>
     <string name="press_center_to_go_home">לחיצה על הלחצן האמצעי תוביל אותך למסך הבית</string>
-    </resources>
+    <string name="nothing_here">אין כאן כלום... כמעט כאילו אנחנו מנסים לומר שאין לנו טלמטריה. מוזר, נכון?</string>
+</resources>

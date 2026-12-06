@@ -46,12 +46,12 @@
     <string name="location_agps_access_title">Betra posisjon</string>
     <string name="location_access_summary"><b>Gjev appar du har gjeve løyve</b> tilgang til posisjon. Dette kan gjelda noverande og tidlegare stadar.</string>
     <string name="location_agps_access_summary">Når posisjonstenester er på, kan du <b>lasta ned hjelpedata for satellittar frå internett</b>. Dette kan gjera GPS-oppstarten mykje raskare.</string>
-    <string name="update_recovery_title">Oppdater crDroid Recovery</string>
-    <string name="update_recovery_description">Oppdaterer crDroid Recovery ved fyrste oppstart etter kvar oppdatering.</string>
+    <string name="update_recovery_title">Oppdater CharaROM Recovery</string>
+    <string name="update_recovery_description">Oppdaterer CharaROM Recovery ved fyrste oppstart etter kvar oppdatering.</string>
     <string name="update_recovery_warning">Recovery vert oppdatert så snart du er ferdig med oppsettet. Slå av denne funksjonen om du vil halda på noverande versjon.</string>
-    <string name="update_recovery_setting">Oppdater crDroid Recovery saman med operativsystemet</string>
+    <string name="update_recovery_setting">Oppdater CharaROM Recovery saman med operativsystemet</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">crDroid-funksjonar</string>
+    <string name="setup_services">CharaROM-funksjonar</string>
     <string name="services_os_nav_keys_label"><b>Bruk navigasjonsknappar på skjermen</b> i staden for fysiske knappar.</string>
     <string name="services_full_description"><xliff:g id="pp_explanation">%1$s</xliff:g>\n<xliff:g id="pp_find">%2$s</xliff:g></string>
     <string name="setup_navigation">Navigasjon</string>
@@ -70,4 +70,5 @@
     <string name="swipe_up_to_go_home">Sveip opp for å gå til startskjermen</string>
     <string name="tap_home_to_go_home">Trykk på navigasjonsikonet i midten for å gå til startskjermen</string>
     <string name="press_center_to_go_home">Trykk på midtknappen for å gå til startskjermen</string>
+    <string name="nothing_here">Ingenting her... Nesten som om me prøver å seie at me ikkje har telemetri. Rart, ikkje sant?</string>
 </resources>
