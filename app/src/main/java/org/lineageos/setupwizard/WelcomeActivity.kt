@@ -75,7 +75,6 @@ class WelcomeActivity : SubBaseActivity() {
             }
     }
 
-<<<<<<< HEAD
     private fun fitBrandLogoToViewport() {
         val scrollView = glifLayout.scrollView ?: return
         val logo = findViewById<View>(R.id.brand_logo) ?: return
@@ -97,6 +96,7 @@ class WelcomeActivity : SubBaseActivity() {
         val location = IntArray(2)
         getLocationInWindow(location)
         return location[1] + height
+    }
 
     // Recreate stock dual volume button long-press gesture to toggle TalkBack
     override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
